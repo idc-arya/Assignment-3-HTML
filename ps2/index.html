@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Listings</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 24px;
+            background-color: #f4f6f9;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: #1f2937;
+        }
+
+        #movie-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            gap: 24px;
+        }
+
+        .movie-card {
+            width: 400px;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 12px 24px -8px rgba(31, 41, 55, 0.25);
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .movie-poster {
+            width: 100%;
+            max-width: 340px;
+            height: 290px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .movie-title {
+            margin: 14px 0 8px;
+            font-size: 1.35rem;
+        }
+
+        .movie-rating {
+            margin: 0 0 16px;
+            color: #4b5563;
+            font-size: 1rem;
+        }
+
+        .book-btn {
+            padding: 8px 18px;
+            background-color: #3b82f6;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <main id="movie-grid">
+        <article class="movie-card">
+            <img class="movie-poster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY4MMooHcCxCd-A9oRG9t2Ru8XgsFH-OA31wXrGGoivw&s=10" alt="Doctor Stranger 2">
+            <h2 class="movie-title">Doctor Stranger 2</h2>
+            <p class="movie-rating">Rating:- 4.9</p>
+            <button class="book-btn" type="button">Book Now</button>
+        </article>
+
+        <article class="movie-card">
+            <img class="movie-poster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ACAmzwIcwnAL5rK5-qXtGDoZaZ2Of644qJAEnsuFEQ&s=10" alt="Bhoot bangla">
+            <h2 class="movie-title">Bhoot bangla</h2>
+            <p class="movie-rating">Rating:- 4.1</p>
+            <button class="book-btn" type="button">Book Now</button>
+        </article>
+
+        <article class="movie-card">
+            <img class="movie-poster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsM3OjQR-x2Y3Jetwp7M130jDJVAK5blMqP5CCBIbINg&s=10" alt="Spidee-Man">
+            <h2 class="movie-title">Spidee-Man</h2>
+            <p class="movie-rating">Rating:- 5</p>
+            <button class="book-btn" type="button">Book Now</button>
+        </article>
+
+        <article class="movie-card">
+            <img class="movie-poster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYHyzc4-27bKfxcfH9tRXoRqnqBzc9wICe9JnvIYrpfg&s=10" alt="Jurassic World">
+            <h2 class="movie-title">Jurassic World</h2>
+            <p class="movie-rating">Rating:- 4.3</p>
+            <button class="book-btn" type="button">Book Now</button>
+        </article>
+
+        <article class="movie-card">
+            <img class="movie-poster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOBtIlgdmO9b0by_qDz0wBPBIeVdHtxlgmK6ei0HU62A&s=10" alt="KGF 2">
+            <h2 class="movie-title">KGF 2</h2>
+            <p class="movie-rating">Rating:- 4.5</p>
+            <button class="book-btn" type="button">Book Now</button>
+        </article>
+
+        <article class="movie-card">
+            <img class="movie-poster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfyQprM7MGeetpqTPcRoYVKJt0YyAjvkm-nYetVpYU8A&s=10" alt="RRR">
+            <h2 class="movie-title">RRR</h2>
+            <p class="movie-rating">Rating:- 4.9</p>
+            <button class="book-btn" type="button">Book Now</button>
+        </article>
+    </main>
+</body>
+</html>
